@@ -1,0 +1,5 @@
+.venv/
+covid_data_not_null.csv
+covid_data.csv
+
+*.csv
